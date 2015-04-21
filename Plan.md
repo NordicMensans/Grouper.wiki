@@ -20,3 +20,7 @@ When an Admin installs Grouper on his or her server, a user should be able to fo
 2. Click the button and see an authentication form.
 3. Enter his or her details from one of the available third party authentication services.
 4. Upon validation, be added to the selected groups on Facebook.
+
+NOTES:
+Could this DB-design be used ?
+https://www.facebook.com/groups/webboardtechgroup/635868583209062/
